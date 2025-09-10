@@ -1,0 +1,2 @@
+conda create -n machine_learning_group_project python
+pip install pandas numpy lightgbm scikit-learn
